@@ -1,16 +1,13 @@
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import {
   Check,
-  Star,
   Bot,
   MenuIcon,
   CreditCard,
   Users,
   ChefHat,
   MessageCircle,
-  ArrowRight,
   Clock,
   TrendingUp,
   Zap,
@@ -41,7 +38,6 @@ export default function IAMenuLanding() {
               Como Funciona
             </Link>
           </nav>
-
         </div>
       </header>
 
@@ -63,8 +59,7 @@ export default function IAMenuLanding() {
                 </h1>
                 <p className="text-xl text-muted-foreground max-w-[600px]">
                   Converse com nosso assitente inteligente direto no WhatsApp do restaurante. Tire dúvidas sobre o
-                  cardápio, receba recomendações personalizadas e faça seu pedido, tudo sem baixar apps ou criar
-                  contas.
+                  cardápio, receba recomendações personalizadas e faça seu pedido, tudo sem baixar apps ou criar contas.
                 </p>
               </div>
 
@@ -93,7 +88,6 @@ export default function IAMenuLanding() {
                 height={600}
                 className="relative rounded-2xl shadow-2xl"
               />
-             
             </div>
           </div>
         </div>
@@ -108,8 +102,8 @@ export default function IAMenuLanding() {
             </Badge>
             <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Tudo no WhatsApp que você já usa</h2>
             <p className="text-xl text-muted-foreground max-w-[800px] mx-auto">
-              Nosso assistente de IA funciona direto no WhatsApp do restaurante. Nada de baixar apps ou criar contas, use o
-              que você já tem no celular.
+              Nosso assistente de IA funciona direto no WhatsApp do restaurante. Nada de baixar apps ou criar contas,
+              use o que você já tem no celular.
             </p>
           </div>
 
@@ -345,7 +339,8 @@ export default function IAMenuLanding() {
                   <div className="w-11/12">
                     <h3 className="font-semibold">Atendimento rápido</h3>
                     <p className="text-muted-foreground">
-                      IA responde rapidamente tirando dúvidas básicas e liberando sua equipe para focar no que mais importa.
+                      IA responde rapidamente tirando dúvidas básicas e liberando sua equipe para focar no que mais
+                      importa.
                     </p>
                   </div>
                 </div>
@@ -361,20 +356,21 @@ export default function IAMenuLanding() {
           <div className="text-center space-y-8 max-w-3xl mx-auto">
             <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Pronto para revolucionar seus pedidos?</h2>
             <p className="text-xl text-muted-foreground">
-              Junte-se a nós e venha vender mais pelo WhatsApp com a ajuda da nossa IA. Seus clientes vão amar a praticidade!
+              Junte-se a nós e venha vender mais pelo WhatsApp com a ajuda da nossa IA. Seus clientes vão amar a
+              praticidade!
             </p>
             <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground">
               <div className="flex items-center space-x-2">
                 <Check className="h-4 w-4 text-green-500" />
-                  <span>Respostas rápidas</span>
+                <span>Respostas rápidas</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Check className="h-4 w-4 text-green-500" />
-                  <span>Sem cadastros</span>
+                <span>Sem cadastros</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Check className="h-4 w-4 text-green-500" />
-                  <span>Direto no WhatsApp</span>
+                <span>Direto no WhatsApp</span>
               </div>
             </div>
           </div>
@@ -393,7 +389,8 @@ export default function IAMenuLanding() {
                 <span className="text-xl font-bold">IA Menu</span>
               </div>
               <p className="text-gray-400 max-w-xs">
-                Assistente de IA que funciona direto no WhatsApp do restaurante. Tire dúvidas sobre o cardápio e faça seu pedido. Sem complicação, só praticidade.
+                Assistente de IA que funciona direto no WhatsApp do restaurante. Tire dúvidas sobre o cardápio e faça
+                seu pedido. Sem complicação, só praticidade.
               </p>
             </div>
 
@@ -415,7 +412,11 @@ export default function IAMenuLanding() {
           </div>
 
           <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; {new Date().getFullYear()} IA Menu. Todos os direitos reservados.</p>
+            <div className="space-y-1">
+              <p>&copy; {new Date().getFullYear()} IA Menu. Todos os direitos reservados.</p>
+              <p className="text-sm">TIAGO BARROSO OLIVEIRA CONSULTORIA EM TI LTDA - ME</p>
+              <p className="text-sm">CNPJ: 35.097.222/0001-59</p>
+            </div>
           </div>
         </div>
       </footer>
